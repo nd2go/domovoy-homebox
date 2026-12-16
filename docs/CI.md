@@ -68,11 +68,9 @@ first run. Availability of mandatory checks is verified in repository settings;
 this file alone does not configure or prove enforcement. The parent Domovoy
 private repository on GitHub Free uses a manual merge rule.
 
-Inherited publishing, release, currency-update, issue automation, cleanup,
-upgrade and Copilot setup workflows are restricted to `sysadminsmedia/homebox`.
-They do not execute in this fork. CI does not publish images, deploy, update QA,
-or change the application dependencies or runtime behavior.
+The fork has no scheduled workflows. It uses the official Homebox images.
+Keep the three Docker publishing workflows and Docker Cleanup out of this fork.
+Check the workflow triggers after each upstream merge.
+The original repository alone runs the remaining release and maintenance jobs.
 
-Tracking issue: https://github.com/nd2go/domovoy/issues/19. Complete acceptance
-also requires red/green runs, a documentation-only PR and a push to `main` in
-all three repositories; introducing this workflow alone does not complete it.
+See [CI acceptance](https://github.com/nd2go/domovoy/issues/19) for the initial test results.
